@@ -40,7 +40,7 @@ For now, I've made very good progress on all Biped modules and I also started de
   - Resume Pro : [https://drive.google.com/drive/folders/1vw7Yl9z-w1vObgKibN18ATwdODarjtdM?usp=drive_link](https://drive.google.com/drive/folders/1vw7Yl9z-w1vObgKibN18ATwdODarjtdM?usp=drive_link) 
 
 
-**I want to thank my internship supervisors Simon Legrand and Gilles de Saint-Haubert at the Studio Benuts (La Hulpe, Belgium)
+**I want to thank my internship supervisors Simon Legrand and Gilles de Saint-Aubert at the Studio Benuts (La Hulpe, Belgium)
 for teaching me OOP programming and how to "python" the good way.**
 
 

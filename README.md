@@ -1,4 +1,4 @@
-# Hello, my name is Emmanuel Chagnon, I am a Junior Rigging, TD and Pipeline Artist based in Paris, France.
+# Hello, my name is Emmanuel Chagnon, I am a Rigging Artist at Asobo Studio, TD and Pipeline Artist Junior based in Paris/Bordeaux, France.
 
 ![](/bannermarch2026.png)
 
